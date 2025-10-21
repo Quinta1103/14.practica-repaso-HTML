@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva</title>
+</head>
+<body>
+    <h1>Haga su reserva</h1>
+    <form action="procesareserva.php" method="get">
+       <fieldset>
+        <p>
+            <label for="nom">Nombre:</label>
+            <input type="text" name="nom" id="nom" required maxlength="100" autofocus>
+       </p>
+       <p>
+            <label for="ape">Apellidos:</label>
+            <input type="text" name="ape" id="ape" required maxlength="100">
+       </p>
+       <p>
+            <label for="dni">DNI:</label>
+            <input type="text" name="dni" id="dni" required placeholder="DNI Con letra" maxlength="10">
+       </p>
+       </fieldset>
+       <p>
+        <label for="individual">Individual:</label>
+            <input type="radio" name="Habitación" id="individual">
+        <label for="doble">Doble:</label>
+            <input type="radio" name="Habitación" id="doble">
+        <label for="triple">Triple:</label>
+            <input type="radio" name="Habitación" id="triple">
+       </p>
+       <p>
+        <label for="numero">Número de personas:</label>
+        <select name="numero" id="numero">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+        </select>
+       </p>
+       <p>
+        <label for="mascotas">Llevo mascotas</label>
+        <input type="checkbox" name="mascotas" id="mascotas">
+       </p>
+       <label for="fecha">Fecha de llegada:</label>
+       <input type="date" name="fecha" id="fecha">
+       <p>
+        <label for="hora">Hora de llegada:</label>
+        <input type="time" name="hora" id="hora">
+       </p>
+       <input type="submit">
+       <input type="reset">
+    </form>
+    <p><a href="index.html">Volver</a></p>
+</body>
+</html>
